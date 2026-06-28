@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SudokuX</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>SudokuX</h1>
+
+        <p>Challenge Your Brain</p>
+
+    </header>
+
+
+    <div class="top-bar">
+
+        <div class="difficulty">
+
+            <label>Difficulty</label>
+
+            <select id="difficulty">
+
+                <option value="easy">Easy</option>
+
+                <option value="medium">Medium</option>
+
+                <option value="hard">Hard</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="timer">
+
+            ⏱️ <span id="time">00:00</span>
+
+        </div>
+
+
+        <div class="mistakes">
+
+            ❤️❤️❤️
+
+        </div>
+
+    </div>
+
+
+
+    <div id="board">
+
+    </div>
+
+
+
+    <div class="number-pad">
+
+        <button class="number">1</button>
+        <button class="number">2</button>
+        <button class="number">3</button>
+        <button class="number">4</button>
+        <button class="number">5</button>
+        <button class="number">6</button>
+        <button class="number">7</button>
+        <button class="number">8</button>
+        <button class="number">9</button>
+
+    </div>
+
+
+
+    <div class="controls">
+
+        <button id="erase">
+            Erase
+        </button>
+
+        <button id="hint">
+            Hint
+        </button>
+
+        <button id="check">
+            Check
+        </button>
+
+        <button id="reset">
+            Reset
+        </button>
+
+        <button id="newGame">
+            New Game
+        </button>
+
+    </div>
+
+
+
+    <div class="scoreboard">
+
+        <div>
+
+            Score
+
+            <h2 id="score">
+                0
+            </h2>
+
+        </div>
+
+        <div>
+
+            Best
+
+            <h2 id="best-score">
+                0
+            </h2>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
